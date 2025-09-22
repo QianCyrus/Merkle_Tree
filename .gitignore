@@ -1,0 +1,12 @@
+# 由 prover.py 生成的結果檔案
+merkle_proof.txt
+
+# Python 的快取檔案和目錄
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 作業系統或編輯器產生的檔案 (可選，但建議加入)
+.DS_Store
+.vscode/
